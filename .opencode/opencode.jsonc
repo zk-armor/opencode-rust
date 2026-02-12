@@ -8,7 +8,16 @@
       "options": {},
     },
   },
-  "mcp": {},
+  "mcp": {
+    "github": {
+      "type": "local",
+      "command": ["/home/ubuntu/go/bin/github-mcp-server", "stdio", "--toolsets", "default,projects"],
+      "environment": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "{env:GITHUB_PERSONAL_ACCESS_TOKEN}"
+      },
+      "enabled": true,
+    },
+  },
   "tools": {
     "github-triage": false,
     "github-pr-search": false,
